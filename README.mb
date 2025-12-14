@@ -1,0 +1,17 @@
+# Mobilis Sampling Application
+
+## Description
+A sampling application developed during my internship at ATM Mobilis.
+The app allows data filtering and sample generation from client datasets.
+
+## Features
+- User authentication
+- Excel file upload
+- Filtering (gender, wilaya, offers, technology)
+- Sample generation
+- Export to Excel
+
+## Tools
+- Python (backend)
+- React (frontend)
+- Pandas
